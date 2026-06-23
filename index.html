@@ -1,0 +1,1081 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>RASA NUSANTARA FEST 2025 - UTS Web Desain 2 | Paket B</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap4.6.2/dist/css/bootstrap.min.css"/>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+    <style>
+        /* ==============================================
+        STYLE DASAR - DIKEMBANGKAN DENGAN KREATIVITAS
+        ============================================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #faf7f2;
+            color: #1c1810;
+            overflow-x: hidden;
+        }
+        
+        /* ===== HERO SECTION - DIMODIFIKASI ===== */
+        .hero {
+            background: linear-gradient(135deg, #0a0806 0%, #1c1810 40%, #2a1f12 70%, #1c1810 100%);
+            padding: 100px 0 80px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(ellipse at 30% 50%, rgba(232,168,78,0.08) 0%, transparent 60%);
+            animation: heroGlow 8s ease-in-out infinite;
+        }
+        @keyframes heroGlow {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            50% { transform: translate(5%, 5%) scale(1.1); }
+        }
+        .hero::after {
+            content: '✦ ✦ ✦';
+            position: absolute;
+            bottom: 20px;
+            left: 50%;
+            transform: translateX(-50%);
+            color: rgba(232,168,78,0.15);
+            font-size: 1.2rem;
+            letter-spacing: 20px;
+        }
+        .hero .container {
+            position: relative;
+            z-index: 1;
+        }
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.2rem;
+            font-weight: 900;
+            color: #faf7f2;
+            letter-spacing: 4px;
+            text-transform: uppercase;
+            margin-bottom: 15px;
+            animation: fadeInDown 1s ease;
+        }
+        .hero h1 span {
+            color: #e8a84e;
+            text-shadow: 0 0 40px rgba(232,168,78,0.3);
+            position: relative;
+        }
+        .hero h1 span::after {
+            content: '';
+            position: absolute;
+            bottom: -5px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #e8a84e, transparent);
+        }
+        .hero p {
+            color: #a89888;
+            font-size: 1.15rem;
+            font-weight: 300;
+            letter-spacing: 1px;
+            animation: fadeInUp 1s ease 0.2s both;
+        }
+        .hero .hero-date {
+            display: inline-block;
+            background: rgba(232,168,78,0.12);
+            border: 1px solid rgba(232,168,78,0.25);
+            padding: 10px 30px;
+            border-radius: 50px;
+            color: #e8a84e;
+            font-weight: 500;
+            margin-top: 15px;
+            font-size: 0.95rem;
+            animation: fadeInUp 1s ease 0.4s both;
+            backdrop-filter: blur(10px);
+        }
+        .hero .hero-date i {
+            margin: 0 8px;
+        }
+        
+        @keyframes fadeInDown {
+            from { opacity: 0; transform: translateY(-30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes fadeInUp {
+            from { opacity: 0; transform: translateY(30px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* ===== SECTION LABEL & TITLE ===== */
+        .soal-label {
+            display: inline-block;
+            background: linear-gradient(135deg, #1c1810, #2a241c);
+            color: #e8a84e;
+            padding: 6px 20px;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            border-radius: 50px;
+            margin-bottom: 12px;
+            border: 1px solid rgba(232,168,78,0.2);
+            position: relative;
+        }
+        .soal-label::before {
+            content: '✦ ';
+            color: #e8a84e;
+        }
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-weight: 700;
+            color: #1c1810;
+            margin-top: 0;
+            font-size: 2.5rem;
+            position: relative;
+        }
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 4px;
+            background: linear-gradient(90deg, #e8a84e, #c17f3a);
+            margin-top: 10px;
+            border-radius: 2px;
+        }
+        .section-title.text-center::after {
+            margin: 10px auto 0;
+        }
+        
+        section {
+            padding: 70px 0;
+            position: relative;
+        }
+        section:nth-child(even) {
+            background: #fcfaf8;
+        }
+        
+        /* ===== SECTION DESCRIPTION ===== */
+        .section-desc {
+            color: #7a7068;
+            font-size: 0.9rem;
+            margin-bottom: 35px;
+            background: linear-gradient(135deg, #f8f4ee, #f0ebe5);
+            padding: 14px 22px;
+            border-radius: 12px;
+            border-left: 5px solid #e8a84e;
+            font-style: italic;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.03);
+        }
+        .section-desc strong {
+            color: #1c1810;
+        }
+
+        /* ===== BOOTH CARDS - KREATIF ===== */
+        .booth-card {
+            background: #fff;
+            border: 1px solid #e8e0d8;
+            border-radius: 16px;
+            padding: 28px 20px 22px;
+            text-align: center;
+            height: 100%;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        .booth-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(180deg, rgba(232,168,78,0.05) 0%, transparent 100%);
+            opacity: 0;
+            transition: opacity 0.5s ease;
+        }
+        .booth-card:hover::before {
+            opacity: 1;
+        }
+        .booth-card::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 4px;
+            background: linear-gradient(90deg, #e8a84e, #c17f3a, #e8a84e);
+            background-size: 200% 100%;
+            transform: scaleX(0);
+            transform-origin: left;
+            transition: transform 0.5s ease;
+        }
+        .booth-card:hover::after {
+            transform: scaleX(1);
+            animation: shimmerLine 1.5s ease-in-out infinite;
+        }
+        @keyframes shimmerLine {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .booth-card:hover {
+            transform: translateY(-12px) scale(1.02);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            border-color: #d4c8bc;
+        }
+        .booth-card .booth-icon {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .booth-card:hover .booth-icon {
+            transform: scale(1.2) rotate(-5deg);
+        }
+        .booth-card h5 {
+            font-weight: 700;
+            font-size: 1.05rem;
+            margin-top: 6px;
+            color: #1c1810;
+            font-family: 'Playfair Display', serif;
+        }
+        .booth-card p {
+            font-size: 0.85rem;
+            color: #7a7068;
+            margin-bottom: 12px;
+            line-height: 1.6;
+        }
+        .booth-card .origin-tag {
+            display: inline-block;
+            background: linear-gradient(135deg, #f0ebe5, #e8e0d8);
+            color: #5a5248;
+            font-size: 0.7rem;
+            font-weight: 600;
+            padding: 4px 18px;
+            border-radius: 50px;
+            letter-spacing: 0.5px;
+            transition: all 0.3s ease;
+        }
+        .booth-card:hover .origin-tag {
+            background: linear-gradient(135deg, #e8a84e, #c17f3a);
+            color: #fff;
+        }
+
+        /* ===== TICKET CARDS - KREATIF ===== */
+        .ticket-card {
+            background: #fff;
+            border: 1px solid #e8e0d8;
+            border-radius: 20px;
+            padding: 35px 25px 30px;
+            height: 100%;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+            overflow: hidden;
+        }
+        .ticket-card::before {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            height: 6px;
+            background: linear-gradient(90deg, #d4c8bc, #e8e0d8, #d4c8bc);
+        }
+        .ticket-card:hover {
+            transform: translateY(-12px);
+            box-shadow: 0 20px 50px rgba(0,0,0,0.1);
+            border-color: #d4c8bc;
+        }
+        .ticket-card .price {
+            font-size: 2.6rem;
+            font-weight: 900;
+            color: #1c1810;
+            font-family: 'Playfair Display', serif;
+            transition: color 0.3s ease;
+        }
+        .ticket-card.featured {
+            border: 2px solid #e8a84e;
+            background: linear-gradient(180deg, #fffbf4, #fff7ec);
+            box-shadow: 0 8px 35px rgba(232,168,78,0.15);
+        }
+        .ticket-card.featured::before {
+            background: linear-gradient(90deg, #e8a84e, #c17f3a, #e8a84e);
+            background-size: 200% 100%;
+            animation: shimmerLine 2s linear infinite;
+        }
+        .ticket-card.featured:hover {
+            box-shadow: 0 25px 60px rgba(232,168,78,0.25);
+            border-color: #c17f3a;
+        }
+        .ticket-card.featured .price {
+            color: #c17f3a;
+        }
+        .ticket-card .badge-featured {
+            position: absolute;
+            top: -12px;
+            left: 50%;
+            transform: translateX(-50%);
+            background: linear-gradient(135deg, #e8a84e, #c17f3a);
+            color: #fff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            padding: 5px 22px;
+            border-radius: 50px;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            box-shadow: 0 4px 20px rgba(232,168,78,0.4);
+            animation: pulse 2s ease-in-out infinite;
+        }
+        @keyframes pulse {
+            0%, 100% { transform: translateX(-50%) scale(1); }
+            50% { transform: translateX(-50%) scale(1.05); }
+        }
+        .ticket-card ul {
+            list-style: none;
+            padding: 0;
+            font-size: 0.85rem;
+            color: #5a5248;
+            text-align: left;
+            margin: 20px 0;
+        }
+        .ticket-card ul li {
+            padding: 7px 0;
+            border-bottom: 1px solid #f5f0e8;
+            transition: all 0.3s ease;
+        }
+        .ticket-card ul li:last-child {
+            border-bottom: none;
+        }
+        .ticket-card ul li::before {
+            content: "✓";
+            color: #e8a84e;
+            font-weight: 700;
+            margin-right: 10px;
+        }
+        .ticket-card:hover ul li {
+            padding-left: 5px;
+        }
+        .btn-beli {
+            background: #1c1810;
+            color: #fff;
+            border: none;
+            padding: 12px 45px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 0.85rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-beli::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.15), transparent);
+            transition: left 0.5s ease;
+        }
+        .btn-beli:hover::before {
+            left: 100%;
+        }
+        .btn-beli:hover {
+            background: #e8a84e;
+            color: #1c1810;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(232,168,78,0.3);
+        }
+        .ticket-card.featured .btn-beli {
+            background: linear-gradient(135deg, #e8a84e, #c17f3a);
+            color: #1c1810;
+        }
+        .ticket-card.featured .btn-beli:hover {
+            background: linear-gradient(135deg, #c17f3a, #a86520);
+            color: #fff;
+            transform: scale(1.05);
+            box-shadow: 0 10px 30px rgba(232,168,78,0.4);
+        }
+
+        /* ===== CONTACT CARDS - KREATIF ===== */
+        .kontak-card {
+            background: #fff;
+            border-radius: 16px;
+            padding: 30px 20px;
+            border: 1px solid #e8e0d8;
+            height: 100%;
+            text-align: center;
+            transition: all 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            position: relative;
+        }
+        .kontak-card::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 0;
+            height: 3px;
+            background: linear-gradient(90deg, #e8a84e, #c17f3a);
+            transition: width 0.4s ease;
+            border-radius: 0 0 16px 16px;
+        }
+        .kontak-card:hover::after {
+            width: 80%;
+        }
+        .kontak-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 15px 40px rgba(0,0,0,0.06);
+            border-color: #d4c8bc;
+        }
+        .kontak-card .icon {
+            font-size: 2.8rem;
+            margin-bottom: 12px;
+            display: block;
+            transition: transform 0.5s ease;
+        }
+        .kontak-card:hover .icon {
+            transform: scale(1.15) rotate(-5deg);
+        }
+        .kontak-card h6 {
+            font-weight: 700;
+            color: #1c1810;
+            font-size: 0.95rem;
+            font-family: 'Playfair Display', serif;
+        }
+        .kontak-card p {
+            color: #7a7068;
+            margin-bottom: 0;
+            font-size: 0.9rem;
+        }
+        .sosmed-icon {
+            display: inline-block;
+            width: 48px;
+            height: 48px;
+            line-height: 48px;
+            border-radius: 50%;
+            background: #1c1810;
+            color: #faf7f2;
+            font-size: 1.2rem;
+            text-align: center;
+            margin: 0 6px;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            text-decoration: none;
+        }
+        .sosmed-icon:hover {
+            background: linear-gradient(135deg, #e8a84e, #c17f3a);
+            color: #1c1810;
+            transform: scale(1.2) rotate(-8deg);
+            text-decoration: none;
+            box-shadow: 0 10px 30px rgba(232,168,78,0.3);
+        }
+
+        /* ===== FORM - KREATIF ===== */
+        .form-card {
+            background: #fff;
+            border: 1px solid #e8e0d8;
+            border-radius: 20px;
+            padding: 40px;
+            box-shadow: 0 8px 40px rgba(0,0,0,0.04);
+            position: relative;
+            overflow: hidden;
+        }
+        .form-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            height: 5px;
+            background: linear-gradient(90deg, #e8a84e, #c17f3a, #e8a84e);
+            background-size: 200% 100%;
+            animation: shimmerLine 3s linear infinite;
+        }
+        .form-card .form-group {
+            margin-bottom: 1.3rem;
+        }
+        .form-card label {
+            font-weight: 600;
+            font-size: 0.9rem;
+            color: #1c1810;
+        }
+        .form-card .form-control {
+            border-radius: 12px;
+            border: 2px solid #e8e0d8;
+            padding: 12px 18px;
+            transition: all 0.4s ease;
+            font-family: 'Poppins', sans-serif;
+        }
+        .form-card .form-control:focus {
+            border-color: #e8a84e;
+            box-shadow: 0 0 0 6px rgba(232,168,78,0.12);
+            transform: translateY(-2px);
+        }
+        .form-card .form-text {
+            color: #8a7a6a;
+            font-size: 0.78rem;
+            margin-top: 5px;
+        }
+        .btn-warning-custom {
+            background: linear-gradient(135deg, #e8a84e, #c17f3a);
+            color: #1c1810;
+            border: none;
+            padding: 15px;
+            font-weight: 700;
+            border-radius: 12px;
+            width: 100%;
+            font-size: 1.05rem;
+            transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            cursor: pointer;
+            letter-spacing: 0.5px;
+            position: relative;
+            overflow: hidden;
+        }
+        .btn-warning-custom::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.2), transparent);
+            transition: left 0.5s ease;
+        }
+        .btn-warning-custom:hover::before {
+            left: 100%;
+        }
+        .btn-warning-custom:hover {
+            background: linear-gradient(135deg, #c17f3a, #a86520);
+            color: #fff;
+            transform: translateY(-3px);
+            box-shadow: 0 10px 35px rgba(232,168,78,0.3);
+        }
+
+        /* ===== IDENTITY BAR - KREATIF ===== */
+        .identity-bar {
+            background: linear-gradient(135deg, #e8a84e, #d4943a, #c17f3a);
+            color: #1c1810;
+            padding: 12px 0;
+            text-align: center;
+            font-weight: 700;
+            font-size: 0.95rem;
+            letter-spacing: 1px;
+            position: relative;
+            border-bottom: 3px solid rgba(255,255,255,0.15);
+        }
+        .identity-bar::after {
+            content: '';
+            position: absolute;
+            bottom: -3px;
+            left: 0;
+            right: 0;
+            height: 3px;
+            background: linear-gradient(90deg, transparent, #fff, transparent);
+            animation: shimmerBar 3s ease-in-out infinite;
+        }
+        @keyframes shimmerBar {
+            0%, 100% { opacity: 0.3; }
+            50% { opacity: 1; }
+        }
+        .identity-bar i {
+            margin: 0 10px;
+        }
+
+        /* ===== FOOTER - KREATIF ===== */
+        footer {
+            background: linear-gradient(135deg, #0a0806, #1c1810);
+            text-align: center;
+            padding: 40px;
+            color: #5a5248;
+            font-size: 0.85rem;
+            border-top: 1px solid rgba(232,168,78,0.1);
+        }
+        footer p {
+            margin: 0;
+        }
+        footer .footer-divider {
+            display: inline-block;
+            width: 30px;
+            height: 2px;
+            background: linear-gradient(90deg, #e8a84e, #c17f3a);
+            margin: 10px 0;
+            border-radius: 2px;
+        }
+
+        /* ===== TOAST NOTIFICATION - KREATIF ===== */
+        .toast-notification {
+            position: fixed;
+            top: 25px;
+            right: 25px;
+            background: linear-gradient(135deg, #1c1810, #2a241c);
+            color: #faf7f2;
+            padding: 18px 28px;
+            border-radius: 14px;
+            border-left: 5px solid #e8a84e;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.3);
+            z-index: 9999;
+            display: none;
+            animation: slideIn 0.6s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            max-width: 400px;
+            backdrop-filter: blur(10px);
+        }
+        .toast-notification.show {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        @keyframes slideIn {
+            from { transform: translateX(100%) scale(0.9); opacity: 0; }
+            to { transform: translateX(0) scale(1); opacity: 1; }
+        }
+        .toast-notification .toast-close {
+            background: none;
+            border: none;
+            color: #8a7a6a;
+            font-size: 1.3rem;
+            cursor: pointer;
+            margin-left: 20px;
+            transition: all 0.3s ease;
+            padding: 0 5px;
+        }
+        .toast-notification .toast-close:hover {
+            color: #fff;
+            transform: rotate(90deg);
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero h1 {
+                font-size: 2.5rem;
+            }
+            .hero {
+                padding: 60px 0 50px;
+            }
+            section {
+                padding: 40px 0;
+            }
+            .section-title {
+                font-size: 1.8rem;
+            }
+            .form-card {
+                padding: 25px 20px;
+            }
+            .ticket-card {
+                padding: 25px 15px;
+            }
+            .booth-card {
+                padding: 20px 15px;
+            }
+            .identity-bar {
+                font-size: 0.8rem;
+                padding: 10px 0;
+            }
+        }
+        @media (max-width: 576px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            .hero .hero-date {
+                font-size: 0.8rem;
+                padding: 8px 20px;
+            }
+            .ticket-card .price {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <!-- IDENTITY BAR - KREATIF -->
+    <div class="identity-bar">
+        <i class="fas fa-star"></i> Nia Alfika <i class="fas fa-circle" style="font-size:4px; vertical-align:middle;"></i> NIM: 25110275 <i class="fas fa-circle" style="font-size:4px; vertical-align:middle;"></i> Kelas: MI7 <i class="fas fa-star"></i>
+    </div>
+
+    <!-- Toast Notification -->
+    <div id="toast" class="toast-notification">
+        <span id="toastMessage"><i class="fas fa-check-circle" style="color:#e8a84e; margin-right:10px;"></i> Tiket berhasil dipesan!</span>
+        <button class="toast-close" onclick="closeToast()">✕</button>
+    </div>
+
+    <!-- ==============================
+    HERO SECTION - DIMODIFIKASI KREATIF
+    ============================== -->
+    <div class="hero">
+        <div class="container">
+            <h1>RASA <span>NUSANTARA</span> FEST 2025</h1>
+            <p><i class="fas fa-utensils" style="color:#e8a84e; margin-right:10px;"></i> Satu Tempat, Ratusan Cita Rasa dari Seluruh Penjuru Indonesia</p>
+            <div class="hero-date">
+                <i class="fas fa-calendar-alt"></i> 22-24 Agustus 2025 &nbsp;&nbsp;|&nbsp;&nbsp; <i class="fas fa-map-marker-alt"></i> Lapangan Gasibu, Bandung
+            </div>
+        </div>
+    </div>
+
+    <!-- ==============================
+    SOAL 1 – SISTEM GRID BOOTSTRAP
+    ============================== -->
+    <section id="booth">
+        <div class="container">
+            <span class="soal-label">Soal 1 – Grid Bootstrap</span>
+            <h2 class="section-title">Booth Kuliner Unggulan</h2>
+            
+            <div class="row">
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="booth-card">
+                        <span class="booth-icon">🍜</span>
+                        <h5>Mie Aceh Pak Doel</h5>
+                        <p>Mie tebal dengan buah rempah khas Aceh, tersedia pilihan goreng dan buah</p>
+                        <span class="origin-tag">#Aceh</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="booth-card">
+                        <span class="booth-icon">🍢</span>
+                        <h5>Sate Madura Hj. Siti</h5>
+                        <p>Sate ayam dan kambing dengan bumbu kacang legendaris turun-temurun</p>
+                        <span class="origin-tag">#Madura</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="booth-card">
+                        <span class="booth-icon">🍛</span>
+                        <h5>Rendang Bu Minah</h5>
+                        <p>Rendang sapi kering dimasak 8 jam dengan 40 jenis rempah pilihan</p>
+                        <span class="origin-tag">#Padang</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="booth-card">
+                        <span class="booth-icon">🐔</span>
+                        <h5>Ayam Betutu Bali</h5>
+                        <p>Ayam kampung dibalur bumbu base genep dan dipanggang dalam pelepah pisang</p>
+                        <span class="origin-tag">#Bali</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="booth-card">
+                        <span class="booth-icon">🍲</span>
+                        <h5>Pallu Basa Makassar</h5>
+                        <p>Sop berkuah kental dengan isi jeroan sapi dan serundeng kelapa gurih</p>
+                        <span class="origin-tag">#Makassar</span>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 col-12 mb-4">
+                    <div class="booth-card">
+                        <span class="booth-icon">🍰</span>
+                        <h5>Kue Lapis Surabaya</h5>
+                        <p>Kue lapis legit premium tiga lapis dengan butter asli berkualitas tinggi</p>
+                        <span class="origin-tag">#Surabaya</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+    SOAL 2 – TABEL BOOTSTRAP
+    ============================== -->
+    <section id="jadwal">
+        <div class="container">
+            <span class="soal-label">Soal 2 – Tabel Bootstrap</span>
+            <h2 class="section-title">Jadwal Acara Festival</h2>
+            
+            <div class="table-responsive">
+                <table class="table table-bordered table-striped table-hover">
+                    <thead class="thead-dark">
+                        <tr>
+                            <th><i class="fas fa-calendar-day"></i> Hari</th>
+                            <th><i class="fas fa-clock"></i> Waktu</th>
+                            <th><i class="fas fa-tasks"></i> Acara</th>
+                            <th><i class="fas fa-info-circle"></i> Deskripsi</th>
+                            <th><i class="fas fa-stage"></i> Panggung</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Hari 1 (22 Agt)</td>
+                            <td>10.00 – 12.00</td>
+                            <td>Cooking Demo</td>
+                            <td>Demo memasak rendang bersama Chef Vindex</td>
+                            <td>Main Stage</td>
+                        </tr>
+                        <tr>
+                            <td>Hari 1 (22 Agt)</td>
+                            <td>14.00 – 16.00</td>
+                            <td>Lomba Makan Pedas</td>
+                            <td>Kompetisi makan sambal terpedas se-Bandung</td>
+                            <td>Arena B</td>
+                        </tr>
+                        <tr>
+                            <td>Hari 2 (23 Agt)</td>
+                            <td>09.00 – 11.00</td>
+                            <td>Workshop Barista</td>
+                            <td>Belajar latte art dari barista nasional</td>
+                            <td>Arena B</td>
+                        </tr>
+                        <tr>
+                            <td>Hari 2 (23 Agt)</td>
+                            <td>15.00 – 18.00</td>
+                            <td>Food Truck Parade</td>
+                            <td>Parade 20 food truck terbaik dari Jawa Barat</td>
+                            <td>Main Stage</td>
+                        </tr>
+                        <tr>
+                            <td>Hari 3 (24 Agt)</td>
+                            <td>10.00 – 13.00</td>
+                            <td>Lomba Masak</td>
+                            <td>Kompetisi memasak dengan bahan lokal nusantara</td>
+                            <td>Main Stage</td>
+                        </tr>
+                        <tr>
+                            <td>Hari 3 (24 Agt)</td>
+                            <td>16.00 – 19.00</td>
+                            <td>Closing Ceremony</td>
+                            <td>Pengumuman pemenang + makan malam bersama</td>
+                            <td>Main Stage</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+    SOAL 3 – FORM BOOTSTRAP
+    ============================== -->
+    <section id="pesan">
+        <div class="container">
+            <span class="soal-label">Soal 3 – Form Bootstrap</span>
+            <h2 class="section-title">Pesan Tiket</h2>
+            
+            <div class="row justify-content-center">
+                <div class="col-md-8">
+                    <div class="form-card">
+                        <form id="formPesanTiket" onsubmit="return handleSubmit(event)">
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="nama"><i class="fas fa-user" style="color:#e8a84e;"></i> Nama Lengkap</label>
+                                    <input type="text" class="form-control" id="nama" placeholder="Sesuai KTP" required/>
+                                </div>
+                                <div class="form-group col-md-6">
+                                    <label for="email"><i class="fas fa-envelope" style="color:#e8a84e;"></i> Alamat Email</label>
+                                    <input type="email" class="form-control" id="email" placeholder="email@domain.com" required/>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group col-md-6">
+                                    <label for="telp"><i class="fas fa-phone" style="color:#e8a84e;"></i> Nomor Telepon</label>
+                                    <input type="tel" class="form-control" id="telp" placeholder="08xxxxxxxxxx" required/>
+                                </div>
+                                <div class="form-group col-md-6">
+                                    <label for="tiket"><i class="fas fa-ticket-alt" style="color:#e8a84e;"></i> Jenis Tiket</label>
+                                    <select class="form-control" id="tiket" required>
+                                        <option value="">— Pilih Paket Tiket —</option>
+                                        <option>Harian (Rp 45.000)</option>
+                                        <option>Festival Pass (Rp 99.000)</option>
+                                        <option>VIP Pass (Rp 199.000)</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="jumlah"><i class="fas fa-sort-numeric-up" style="color:#e8a84e;"></i> Jumlah Tiket</label>
+                                <input type="number" class="form-control" id="jumlah" min="1" max="10" value="1" required/>
+                                <small class="form-text text-muted"><i class="fas fa-info-circle"></i> Maksimal pembelian 10 tiket per transaksi.</small>
+                            </div>
+                            <div class="form-group">
+                                <div class="form-check">
+                                    <input type="checkbox" class="form-check-input" id="syarat" required/>
+                                    <label class="form-check-label" for="syarat">
+                                        <i class="fas fa-check-circle" style="color:#e8a84e;"></i> Saya menyetujui syarat dan ketentuan Rasa Nusantara Fest 2025.
+                                    </label>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn-warning-custom">
+                                <i class="fas fa-ticket-alt"></i> Pesan Tiket Sekarang
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+    SOAL 4 – IMPLEMENTASI WIREFRAME (Harga Tiket)
+    ============================== -->
+    <section id="harga">
+        <div class="container">
+            <span class="soal-label">Soal 4 – Implementasi Wireframe</span>
+            <h2 class="section-title">Harga Tiket Masuk</h2>
+            
+            <div class="row">
+                <div class="col-md-4 col-12 mb-4">
+                    <div class="ticket-card">
+                        <div class="tier-name">Harian</div>
+                        <div class="price">Rp 45.000</div>
+                        <p style="color:#7a7068; font-size:0.85rem;"><i class="fas fa-clock"></i> Akses 1 hari penuh</p>
+                        <ul>
+                            <li>Masuk ke area festival</li>
+                            <li>Mencicipi 5 menu kuliner</li>
+                            <li>Akses semua panggung</li>
+                        </ul>
+                        <button class="btn-beli" onclick="showToast('✅ Tiket Harian berhasil dipesan!')"><i class="fas fa-shopping-cart"></i> Beli Tiket</button>
+                    </div>
+                </div>
+                <div class="col-md-4 col-12 mb-4">
+                    <div class="ticket-card featured">
+                        <span class="badge-featured"><i class="fas fa-star"></i> Terlaris</span>
+                        <div class="tier-name">Festival Pass</div>
+                        <div class="price">Rp 99.000</div>
+                        <p style="color:#7a7068; font-size:0.85rem;"><i class="fas fa-clock"></i> Akses 3 hari penuh</p>
+                        <ul>
+                            <li>Masuk ke area festival (3 hari)</li>
+                            <li>Mencicipi 10 menu kuliner</li>
+                            <li>Akses semua panggung</li>
+                            <li>Merchandise eksklusif</li>
+                        </ul>
+                        <button class="btn-beli" onclick="showToast('✅ Festival Pass berhasil dipesan!')"><i class="fas fa-shopping-cart"></i> Beli Tiket</button>
+                    </div>
+                </div>
+                <div class="col-md-4 col-12 mb-4">
+                    <div class="ticket-card">
+                        <div class="tier-name">VIP Pass</div>
+                        <div class="price">Rp 199.000</div>
+                        <p style="color:#7a7068; font-size:0.85rem;"><i class="fas fa-crown"></i> Akses premium 3 hari</p>
+                        <ul>
+                            <li>Masuk ke area festival (3 hari)</li>
+                            <li>Mencicipi 15 menu kuliner</li>
+                            <li>Akses semua panggung</li>
+                            <li>VIP Lounge & area khusus</li>
+                            <li>Goodie bag premium</li>
+                        </ul>
+                        <button class="btn-beli" onclick="showToast('✅ VIP Pass berhasil dipesan!')"><i class="fas fa-shopping-cart"></i> Beli Tiket</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==============================
+    SOAL 5 – KREATIVITAS DESAIN (Hubungi Panitia)
+    ============================== -->
+    <section id="kontak">
+        <div class="container">
+            <span class="soal-label">Soal 5 – Kreativitas Desain</span>
+            <h2 class="section-title">Hubungi Panitia</h2>
+            
+            <div class="row">
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="kontak-card">
+                        <span class="icon">📍</span>
+                        <h6>Alamat</h6>
+                        <p>Lapangan Gasibu,<br>Bandung, Jawa Barat</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="kontak-card">
+                        <span class="icon">✉️</span>
+                        <h6>Email</h6>
+                        <p>info@rasanusantara.id</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="kontak-card">
+                        <span class="icon">📞</span>
+                        <h6>Telepon</h6>
+                        <p>+62 812-3456-7890</p>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-3">
+                    <div class="kontak-card">
+                        <span class="icon">📱</span>
+                        <h6>Media Sosial</h6>
+                        <div style="margin-top:10px;">
+                            <a href="#" class="sosmed-icon"><i class="fab fa-instagram"></i></a>
+                            <a href="#" class="sosmed-icon"><i class="fab fa-twitter"></i></a>
+                            <a href="#" class="sosmed-icon"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-divider"></div>
+        <p>RASA NUSANTARA FEST 2025 &copy; Hak Cipta Dilindungi | UTS Web Desain 2 - Paket B</p>
+        <p style="margin-top:5px; font-size:0.75rem; color:#4a423a;">
+            <i class="fas fa-user-graduate"></i> Nia Alfika &nbsp;|&nbsp; <i class="fas fa-id-card"></i> 25110275 &nbsp;|&nbsp; <i class="fas fa-users"></i> MI7
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <script>
+        // Fungsi untuk menampilkan notifikasi
+        function showToast(message) {
+            var toast = document.getElementById('toast');
+            var toastMessage = document.getElementById('toastMessage');
+            toastMessage.innerHTML = message;
+            toast.classList.add('show');
+            
+            // Auto close setelah 3 detik
+            setTimeout(function() {
+                closeToast();
+            }, 3000);
+        }
+
+        // Fungsi untuk menutup notifikasi
+        function closeToast() {
+            var toast = document.getElementById('toast');
+            toast.classList.remove('show');
+        }
+
+        // Fungsi untuk handle submit form
+        function handleSubmit(event) {
+            event.preventDefault();
+            
+            // Validasi checkbox
+            var syarat = document.getElementById('syarat');
+            if (!syarat.checked) {
+                showToast('⚠️ Harap centang syarat & ketentuan terlebih dahulu!');
+                return false;
+            }
+            
+            // Ambil data dari form
+            var nama = document.getElementById('nama').value;
+            var email = document.getElementById('email').value;
+            var telp = document.getElementById('telp').value;
+            var tiket = document.getElementById('tiket').value;
+            var jumlah = document.getElementById('jumlah').value;
+            
+            // Validasi
+            if (!nama || !email || !telp || !tiket) {
+                showToast('⚠️ Harap isi semua data dengan lengkap!');
+                return false;
+            }
+            
+            // Tampilkan pesan sukses
+            showToast('✅ Tiket ' + tiket + ' berhasil dipesan untuk ' + nama + '!');
+            
+            // Reset form setelah berhasil
+            document.getElementById('formPesanTiket').reset();
+            
+            return false;
+        }
+    </script>
+</body>
+</html>
